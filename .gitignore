@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.pyc
+output/
+youtube_packages/
+projects/
+.env
+settings.json
+*.mp4
+*.mp3
+*.wav
+*.m4a
+*.zip
